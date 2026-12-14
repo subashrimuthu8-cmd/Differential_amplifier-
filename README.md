@@ -47,7 +47,7 @@ When simulation finishes,theTransient plots automatically will be poppedup along
 <img width="1600" height="899" alt="WhatsApp Image 2026-12-14 at 14 03 03" src="https://github.com/user-attachments/assets/e6a21e9b-b191-4e8c-8b18-8e2d779aee8c" />
 
 
-## RTESULT:
+## RESULT:
 Design of CMOS Differential Amplifier Transient and op analysesis performed.
 
 
