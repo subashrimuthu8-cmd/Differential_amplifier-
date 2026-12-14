@@ -1,6 +1,6 @@
 # Differential_amplifier-
-## REG NUM :
-## NAME :
+## REG NUM : 212226370006
+## NAME : SUBASHRI M
 ## EXPERIMENT 3:Design a CMOS Differential Amplifier and find out the Transient, DC and OP analysis.
 ## Aim:
 To Design CMOS Differential Amplifier and Perform Transient, DC and OP analysis.
@@ -44,6 +44,8 @@ Netlist and Run in the simulation window start the Simulation.
 When simulation finishes,theTransient plots automatically will be poppedup along file.
 
 ## WAVEFORM:
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-14 at 14 03 03" src="https://github.com/user-attachments/assets/e6a21e9b-b191-4e8c-8b18-8e2d779aee8c" />
+
 
 ## RTESULT:
 Design of CMOS Differential Amplifier Transient and op analysesis performed.
